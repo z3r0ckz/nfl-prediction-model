@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yardas de pase</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/estilos.css">
+</head>
+<body>
+<header>
+  <h1>Yardas de pase</h1>
+  <nav aria-label="Secciones">
+    <a id="ir-jornada" href="#jornada">Jornada</a>
+    <a id="ir-registro" href="#registro">Registro</a>
+  </nav>
+  <button id="actualizar" type="button">Actualizar datos</button>
+</header>
+<p id="aviso" role="status"></p>
+<main>
+  <section id="vista-jornada" aria-labelledby="titulo-jornada">
+    <h2 id="titulo-jornada">Jornada</h2>
+    <p class="guia">La franja clara es donde caería el quarterback 8 de cada 10 veces; el número, lo que espera el modelo. Abre uno para comparar la línea de tu casa, que se marca en amarillo.</p>
+    <div id="campo"></div>
+    <p id="fecha-datos" class="guia"></p>
+  </section>
+  <section id="vista-registro" aria-labelledby="titulo-registro" hidden>
+    <h2 id="titulo-registro">Modelo contra mercado</h2>
+    <div id="resumen"></div>
+    <div id="lineas"></div>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

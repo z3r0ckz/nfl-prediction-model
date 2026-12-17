@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+datos/
+node_modules/
+.env
+# Tus líneas y momios son personales: no se suben.
+registro/

@@ -1,0 +1,14 @@
+{
+  "name": "modelo-nfl-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "revisar": "tsc --noEmit",
+    "construir": "tsc --noEmit && esbuild src/main.ts --bundle --target=es2022 --outfile=publico/app.js",
+    "vigilar": "esbuild src/main.ts --bundle --target=es2022 --outfile=publico/app.js --watch"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.6.0"
+  }
+}
