@@ -1,0 +1,1385 @@
+{
+  "version": 2,
+  "generado": "2026-12-22T19:25:44+00:00",
+  "modelo": "lineal",
+  "temporada": 2026,
+  "semana": 16,
+  "pronosticos": [
+    {
+      "partidoId": "2026_16_HOU_PHI",
+      "fecha": "2026-12-24",
+      "inicio": "2026-12-25T01:15:00+00:00",
+      "qbId": "00-0039163",
+      "qb": "C.J. Stroud",
+      "equipo": "HOU",
+      "rival": "PHI",
+      "local": false,
+      "partidosPrevios": 65,
+      "yardasEsperadas": 215.6,
+      "rango80": [
+        121.8,
+        311.0
+      ],
+      "mediana": 215.4,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.716
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.584
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.452
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.32
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.21
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.128
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_HOU_PHI",
+      "fecha": "2026-12-24",
+      "inicio": "2026-12-25T01:15:00+00:00",
+      "qbId": "00-0039398",
+      "qb": "Joe Milton III",
+      "equipo": "PHI",
+      "rival": "HOU",
+      "local": true,
+      "partidosPrevios": 7,
+      "yardasEsperadas": 170.2,
+      "rango80": [
+        76.4,
+        265.6
+      ],
+      "mediana": 170.1,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.479
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.342
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.225
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.143
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.079
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.042
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_BUF_DEN",
+      "fecha": "2026-12-25",
+      "inicio": "2026-12-25T21:30:00+00:00",
+      "qbId": "00-0034857",
+      "qb": "Josh Allen",
+      "equipo": "BUF",
+      "rival": "DEN",
+      "local": false,
+      "partidosPrevios": 153,
+      "yardasEsperadas": 260.6,
+      "rango80": [
+        166.8,
+        356.0
+      ],
+      "mediana": 260.4,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.88
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.799
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.694
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.559
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.422
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.293
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_BUF_DEN",
+      "fecha": "2026-12-25",
+      "inicio": "2026-12-25T21:30:00+00:00",
+      "qbId": "00-0039732",
+      "qb": "Bo Nix",
+      "equipo": "DEN",
+      "rival": "BUF",
+      "local": true,
+      "partidosPrevios": 50,
+      "yardasEsperadas": 250.5,
+      "rango80": [
+        156.7,
+        345.9
+      ],
+      "mediana": 250.3,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.849
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.757
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.64
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.505
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.369
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.245
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_GB_CHI",
+      "fecha": "2026-12-25",
+      "inicio": "2026-12-25T18:00:00+00:00",
+      "qbId": "00-0036264",
+      "qb": "Jordan Love",
+      "equipo": "GB",
+      "rival": "CHI",
+      "local": false,
+      "partidosPrevios": 66,
+      "yardasEsperadas": 248.1,
+      "rango80": [
+        154.3,
+        343.5
+      ],
+      "mediana": 248.0,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.843
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.748
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.628
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.492
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.357
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.235
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_GB_CHI",
+      "fecha": "2026-12-25",
+      "inicio": "2026-12-25T18:00:00+00:00",
+      "qbId": "00-0039918",
+      "qb": "Caleb Williams",
+      "equipo": "CHI",
+      "rival": "GB",
+      "local": true,
+      "partidosPrevios": 47,
+      "yardasEsperadas": 257.5,
+      "rango80": [
+        163.7,
+        352.9
+      ],
+      "mediana": 257.4,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.869
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.787
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.675
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.543
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.403
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.277
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_LA_SEA",
+      "fecha": "2026-12-25",
+      "inicio": "2026-12-26T01:15:00+00:00",
+      "qbId": "00-0026498",
+      "qb": "Matthew Stafford",
+      "equipo": "LA",
+      "rival": "SEA",
+      "local": false,
+      "partidosPrevios": 138,
+      "yardasEsperadas": 188.4,
+      "rango80": [
+        94.6,
+        283.8
+      ],
+      "mediana": 188.2,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.573
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.438
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.307
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.203
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.122
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.068
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_LA_SEA",
+      "fecha": "2026-12-25",
+      "inicio": "2026-12-26T01:15:00+00:00",
+      "qbId": "00-0034869",
+      "qb": "Sam Darnold",
+      "equipo": "SEA",
+      "rival": "LA",
+      "local": true,
+      "partidosPrevios": 102,
+      "yardasEsperadas": 202.8,
+      "rango80": [
+        109.0,
+        298.2
+      ],
+      "mediana": 202.6,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.651
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.517
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.382
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.254
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.168
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.097
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_CIN_IND",
+      "fecha": "2026-12-26",
+      "inicio": "2026-12-26T21:30:00+00:00",
+      "qbId": "00-0036442",
+      "qb": "Joe Burrow",
+      "equipo": "CIN",
+      "rival": "IND",
+      "local": false,
+      "partidosPrevios": 98,
+      "yardasEsperadas": 289.0,
+      "rango80": [
+        195.2,
+        384.4
+      ],
+      "mediana": 288.9,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.94
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.89
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.813
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.709
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.576
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.442
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_CIN_IND",
+      "fecha": "2026-12-26",
+      "inicio": "2026-12-26T21:30:00+00:00",
+      "qbId": "00-0039164",
+      "qb": "Anthony Richardson",
+      "equipo": "IND",
+      "rival": "CIN",
+      "local": true,
+      "partidosPrevios": 13,
+      "yardasEsperadas": 224.2,
+      "rango80": [
+        130.4,
+        319.6
+      ],
+      "mediana": 224.1,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.753
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.635
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.499
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.363
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.24
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.154
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_WAS_MIN",
+      "fecha": "2026-12-26",
+      "inicio": "2026-12-27T01:00:00+00:00",
+      "qbId": "00-0039910",
+      "qb": "Jayden Daniels",
+      "equipo": "WAS",
+      "rival": "MIN",
+      "local": false,
+      "partidosPrevios": 33,
+      "yardasEsperadas": 195.8,
+      "rango80": [
+        102.0,
+        291.2
+      ],
+      "mediana": 195.7,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.614
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.482
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.345
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.226
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.145
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.081
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_WAS_MIN",
+      "fecha": "2026-12-26",
+      "inicio": "2026-12-27T01:00:00+00:00",
+      "qbId": "00-0029604",
+      "qb": "Kirk Cousins",
+      "equipo": "MIN",
+      "rival": "WAS",
+      "local": true,
+      "partidosPrevios": 128,
+      "yardasEsperadas": 245.2,
+      "rango80": [
+        151.4,
+        340.6
+      ],
+      "mediana": 245.0,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.832
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.735
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.61
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.479
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.342
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.224
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_ARI_NO",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-27T18:00:00+00:00",
+      "qbId": "00-0039577",
+      "qb": "Kedon Slovis",
+      "equipo": "ARI",
+      "rival": "NO",
+      "local": false,
+      "partidosPrevios": 2,
+      "yardasEsperadas": 218.1,
+      "rango80": [
+        124.3,
+        313.5
+      ],
+      "mediana": 217.9,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.725
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.599
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.467
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.333
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.218
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.137
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_ARI_NO",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-27T18:00:00+00:00",
+      "qbId": "00-0039376",
+      "qb": "Spencer Rattler",
+      "equipo": "NO",
+      "rival": "ARI",
+      "local": true,
+      "partidosPrevios": 15,
+      "yardasEsperadas": 233.7,
+      "rango80": [
+        139.9,
+        329.1
+      ],
+      "mediana": 233.6,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.791
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.683
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.549
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.41
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.284
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.186
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_CAR_PIT",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-27T18:00:00+00:00",
+      "qbId": "00-0039150",
+      "qb": "Bryce Young",
+      "equipo": "CAR",
+      "rival": "PIT",
+      "local": false,
+      "partidosPrevios": 55,
+      "yardasEsperadas": 235.3,
+      "rango80": [
+        141.5,
+        330.7
+      ],
+      "mediana": 235.1,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.798
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.692
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.557
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.421
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.291
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.191
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_CAR_PIT",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-27T18:00:00+00:00",
+      "qbId": "00-0040203",
+      "qb": "Will Howard",
+      "equipo": "PIT",
+      "rival": "CAR",
+      "local": true,
+      "partidosPrevios": 0,
+      "yardasEsperadas": 214.1,
+      "rango80": [
+        120.3,
+        309.5
+      ],
+      "mediana": 214.0,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.709
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.576
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.442
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.313
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.205
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.125
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_CLE_BAL",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-27T18:00:00+00:00",
+      "qbId": "00-0040668",
+      "qb": "Shedeur Sanders",
+      "equipo": "CLE",
+      "rival": "BAL",
+      "local": false,
+      "partidosPrevios": 11,
+      "yardasEsperadas": 197.5,
+      "rango80": [
+        103.7,
+        292.9
+      ],
+      "mediana": 197.4,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.625
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.489
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.354
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.233
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.149
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.086
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_CLE_BAL",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-27T18:00:00+00:00",
+      "qbId": "00-0033119",
+      "qb": "Jacoby Brissett",
+      "equipo": "BAL",
+      "rival": "CLE",
+      "local": true,
+      "partidosPrevios": 60,
+      "yardasEsperadas": 215.5,
+      "rango80": [
+        121.7,
+        310.9
+      ],
+      "mediana": 215.3,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.715
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.584
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.451
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.319
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.209
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.128
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_JAX_DAL",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-28T01:20:00+00:00",
+      "qbId": "00-0036971",
+      "qb": "Trevor Lawrence",
+      "equipo": "JAX",
+      "rival": "DAL",
+      "local": false,
+      "partidosPrevios": 93,
+      "yardasEsperadas": 275.7,
+      "rango80": [
+        181.9,
+        371.1
+      ],
+      "mediana": 275.6,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.918
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.85
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.758
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.641
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.506
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.37
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_JAX_DAL",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-28T01:20:00+00:00",
+      "qbId": "00-0033077",
+      "qb": "Dak Prescott",
+      "equipo": "DAL",
+      "rival": "JAX",
+      "local": true,
+      "partidosPrevios": 127,
+      "yardasEsperadas": 258.7,
+      "rango80": [
+        164.9,
+        354.1
+      ],
+      "mediana": 258.5,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.873
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.791
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.683
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.548
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.41
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.284
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_LAC_MIA",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-27T18:00:00+00:00",
+      "qbId": "00-0036355",
+      "qb": "Justin Herbert",
+      "equipo": "LAC",
+      "rival": "MIA",
+      "local": false,
+      "partidosPrevios": 111,
+      "yardasEsperadas": 215.0,
+      "rango80": [
+        121.2,
+        310.4
+      ],
+      "mediana": 214.9,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.713
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.581
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.448
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.317
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.208
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.127
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_LAC_MIA",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-27T18:00:00+00:00",
+      "qbId": "00-0040014",
+      "qb": "Kyle McCord",
+      "equipo": "MIA",
+      "rival": "LAC",
+      "local": true,
+      "partidosPrevios": 5,
+      "yardasEsperadas": 198.3,
+      "rango80": [
+        104.5,
+        293.7
+      ],
+      "mediana": 198.2,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.629
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.493
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.358
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.235
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.151
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.087
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_NE_NYJ",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-27T18:00:00+00:00",
+      "qbId": "00-0038476",
+      "qb": "Tommy DeVito",
+      "equipo": "NE",
+      "rival": "NYJ",
+      "local": false,
+      "partidosPrevios": 11,
+      "yardasEsperadas": 186.7,
+      "rango80": [
+        92.9,
+        282.1
+      ],
+      "mediana": 186.5,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.565
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.43
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.299
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.197
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.118
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.066
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_NE_NYJ",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-27T18:00:00+00:00",
+      "qbId": "00-0030565",
+      "qb": "Geno Smith",
+      "equipo": "NYJ",
+      "rival": "NE",
+      "local": true,
+      "partidosPrevios": 82,
+      "yardasEsperadas": 211.2,
+      "rango80": [
+        117.5,
+        306.6
+      ],
+      "mediana": 211.1,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.697
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.562
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.428
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.296
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.196
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.117
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_SF_KC",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-27T21:25:00+00:00",
+      "qbId": "00-0037834",
+      "qb": "Brock Purdy",
+      "equipo": "SF",
+      "rival": "KC",
+      "local": false,
+      "partidosPrevios": 66,
+      "yardasEsperadas": 249.9,
+      "rango80": [
+        156.1,
+        345.3
+      ],
+      "mediana": 249.7,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.848
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.755
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.638
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.501
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.365
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.242
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_SF_KC",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-27T21:25:00+00:00",
+      "qbId": "00-0033873",
+      "qb": "Patrick Mahomes",
+      "equipo": "KC",
+      "rival": "SF",
+      "local": true,
+      "partidosPrevios": 160,
+      "yardasEsperadas": 235.7,
+      "rango80": [
+        141.9,
+        331.1
+      ],
+      "mediana": 235.5,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.799
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.695
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.559
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.423
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.294
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.192
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_TB_ATL",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-27T18:00:00+00:00",
+      "qbId": "00-0034855",
+      "qb": "Baker Mayfield",
+      "equipo": "TB",
+      "rival": "ATL",
+      "local": false,
+      "partidosPrevios": 136,
+      "yardasEsperadas": 210.8,
+      "rango80": [
+        117.0,
+        306.2
+      ],
+      "mediana": 210.7,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.696
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.56
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.424
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.295
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.193
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.116
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_TB_ATL",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-27T18:00:00+00:00",
+      "qbId": "00-0035710",
+      "qb": "Daniel Jones",
+      "equipo": "ATL",
+      "rival": "TB",
+      "local": true,
+      "partidosPrevios": 95,
+      "yardasEsperadas": 193.8,
+      "rango80": [
+        100.1,
+        289.2
+      ],
+      "mediana": 193.7,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.604
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.47
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.336
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.22
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.14
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.077
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_TEN_LV",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-27T21:05:00+00:00",
+      "qbId": "00-0040676",
+      "qb": "Cam Ward",
+      "equipo": "TEN",
+      "rival": "LV",
+      "local": false,
+      "partidosPrevios": 31,
+      "yardasEsperadas": 262.0,
+      "rango80": [
+        168.2,
+        357.4
+      ],
+      "mediana": 261.9,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.884
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.805
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.699
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.567
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.431
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.301
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_TEN_LV",
+      "fecha": "2026-12-27",
+      "inicio": "2026-12-27T21:05:00+00:00",
+      "qbId": "00-0041562",
+      "qb": "Fernando Mendoza",
+      "equipo": "LV",
+      "rival": "TEN",
+      "local": true,
+      "partidosPrevios": 5,
+      "yardasEsperadas": 260.8,
+      "rango80": [
+        167.1,
+        356.2
+      ],
+      "mediana": 260.7,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.881
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.8
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.696
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.56
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.425
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.295
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_NYG_DET",
+      "fecha": "2026-12-28",
+      "inicio": "2026-12-29T01:15:00+00:00",
+      "qbId": "00-0039923",
+      "qb": "J.J. McCarthy",
+      "equipo": "NYG",
+      "rival": "DET",
+      "local": false,
+      "partidosPrevios": 18,
+      "yardasEsperadas": 236.9,
+      "rango80": [
+        143.1,
+        332.3
+      ],
+      "mediana": 236.8,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.805
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.699
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.566
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.43
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.3
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.197
+        }
+      ]
+    },
+    {
+      "partidoId": "2026_16_NYG_DET",
+      "fecha": "2026-12-28",
+      "inicio": "2026-12-29T01:15:00+00:00",
+      "qbId": "00-0033106",
+      "qb": "Jared Goff",
+      "equipo": "DET",
+      "rival": "NYG",
+      "local": true,
+      "partidosPrevios": 151,
+      "yardasEsperadas": 267.2,
+      "rango80": [
+        173.4,
+        362.6
+      ],
+      "mediana": 267.1,
+      "probMasDe": [
+        {
+          "linea": 174.5,
+          "prob": 0.897
+        },
+        {
+          "linea": 199.5,
+          "prob": 0.824
+        },
+        {
+          "linea": 224.5,
+          "prob": 0.722
+        },
+        {
+          "linea": 249.5,
+          "prob": 0.593
+        },
+        {
+          "linea": 274.5,
+          "prob": 0.462
+        },
+        {
+          "linea": 299.5,
+          "prob": 0.328
+        }
+      ]
+    }
+  ]
+}
