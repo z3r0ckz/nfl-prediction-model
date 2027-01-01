@@ -1,96 +1,10 @@
 {
   "version": 2,
-  "generado": "2026-12-31T19:57:02+00:00",
+  "generado": "2027-01-01T19:57:56+00:00",
   "modelo": "lineal",
   "temporada": 2026,
   "semana": 17,
   "pronosticos": [
-    {
-      "partidoId": "2026_17_BAL_CIN",
-      "fecha": "2026-12-31",
-      "inicio": "2027-01-01T01:15:00+00:00",
-      "qbId": "00-0033119",
-      "qb": "Jacoby Brissett",
-      "equipo": "BAL",
-      "rival": "CIN",
-      "local": false,
-      "partidosPrevios": 61,
-      "yardasEsperadas": 230.6,
-      "rango80": [
-        136.7,
-        325.8
-      ],
-      "mediana": 230.6,
-      "probMasDe": [
-        {
-          "linea": 174.5,
-          "prob": 0.778
-        },
-        {
-          "linea": 199.5,
-          "prob": 0.666
-        },
-        {
-          "linea": 224.5,
-          "prob": 0.532
-        },
-        {
-          "linea": 249.5,
-          "prob": 0.394
-        },
-        {
-          "linea": 274.5,
-          "prob": 0.268
-        },
-        {
-          "linea": 299.5,
-          "prob": 0.174
-        }
-      ]
-    },
-    {
-      "partidoId": "2026_17_BAL_CIN",
-      "fecha": "2026-12-31",
-      "inicio": "2027-01-01T01:15:00+00:00",
-      "qbId": "00-0036442",
-      "qb": "Joe Burrow",
-      "equipo": "CIN",
-      "rival": "BAL",
-      "local": true,
-      "partidosPrevios": 99,
-      "yardasEsperadas": 276.5,
-      "rango80": [
-        182.6,
-        371.8
-      ],
-      "mediana": 276.5,
-      "probMasDe": [
-        {
-          "linea": 174.5,
-          "prob": 0.919
-        },
-        {
-          "linea": 199.5,
-          "prob": 0.853
-        },
-        {
-          "linea": 224.5,
-          "prob": 0.762
-        },
-        {
-          "linea": 249.5,
-          "prob": 0.646
-        },
-        {
-          "linea": 274.5,
-          "prob": 0.511
-        },
-        {
-          "linea": 299.5,
-          "prob": 0.375
-        }
-      ]
-    },
     {
       "partidoId": "2026_17_KC_LAC",
       "fecha": "2027-01-02",
@@ -106,7 +20,7 @@
         157.8,
         347.0
       ],
-      "mediana": 251.8,
+      "mediana": 251.7,
       "probMasDe": [
         {
           "linea": 174.5,
@@ -126,11 +40,11 @@
         },
         {
           "linea": 274.5,
-          "prob": 0.377
+          "prob": 0.376
         },
         {
           "linea": 299.5,
-          "prob": 0.25
+          "prob": 0.251
         }
       ]
     },
@@ -144,16 +58,16 @@
       "rival": "KC",
       "local": true,
       "partidosPrevios": 112,
-      "yardasEsperadas": 206.9,
+      "yardasEsperadas": 207.0,
       "rango80": [
-        113.1,
+        113.0,
         302.2
       ],
-      "mediana": 207.0,
+      "mediana": 206.9,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.673
+          "prob": 0.674
         },
         {
           "linea": 199.5,
@@ -169,7 +83,7 @@
         },
         {
           "linea": 274.5,
-          "prob": 0.179
+          "prob": 0.18
         },
         {
           "linea": 299.5,
@@ -187,16 +101,16 @@
       "rival": "JAX",
       "local": false,
       "partidosPrevios": 34,
-      "yardasEsperadas": 193.2,
+      "yardasEsperadas": 193.3,
       "rango80": [
         99.3,
-        288.4
+        288.6
       ],
       "mediana": 193.2,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.6
+          "prob": 0.601
         },
         {
           "linea": 199.5,
@@ -204,19 +118,19 @@
         },
         {
           "linea": 224.5,
-          "prob": 0.332
+          "prob": 0.333
         },
         {
           "linea": 249.5,
-          "prob": 0.218
+          "prob": 0.219
         },
         {
           "linea": 274.5,
-          "prob": 0.137
+          "prob": 0.138
         },
         {
           "linea": 299.5,
-          "prob": 0.075
+          "prob": 0.076
         }
       ]
     },
@@ -230,16 +144,16 @@
       "rival": "WAS",
       "local": true,
       "partidosPrevios": 94,
-      "yardasEsperadas": 233.8,
+      "yardasEsperadas": 233.9,
       "rango80": [
         139.9,
-        329.0
+        329.2
       ],
       "mediana": 233.8,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.792
+          "prob": 0.793
         },
         {
           "linea": 199.5,
@@ -247,19 +161,19 @@
         },
         {
           "linea": 224.5,
-          "prob": 0.549
+          "prob": 0.55
         },
         {
           "linea": 249.5,
-          "prob": 0.41
+          "prob": 0.411
         },
         {
           "linea": 274.5,
-          "prob": 0.284
+          "prob": 0.285
         },
         {
           "linea": 299.5,
-          "prob": 0.186
+          "prob": 0.187
         }
       ]
     },
@@ -273,36 +187,36 @@
       "rival": "MIA",
       "local": false,
       "partidosPrevios": 154,
-      "yardasEsperadas": 252.0,
+      "yardasEsperadas": 255.8,
       "rango80": [
-        158.2,
-        347.3
+        161.9,
+        351.1
       ],
-      "mediana": 252.1,
+      "mediana": 255.8,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.855
+          "prob": 0.865
         },
         {
           "linea": 199.5,
-          "prob": 0.764
+          "prob": 0.779
         },
         {
           "linea": 224.5,
-          "prob": 0.649
+          "prob": 0.668
         },
         {
           "linea": 249.5,
-          "prob": 0.514
+          "prob": 0.534
         },
         {
           "linea": 274.5,
-          "prob": 0.379
+          "prob": 0.394
         },
         {
           "linea": 299.5,
-          "prob": 0.251
+          "prob": 0.269
         }
       ]
     },
@@ -316,36 +230,36 @@
       "rival": "BUF",
       "local": true,
       "partidosPrevios": 5,
-      "yardasEsperadas": 183.0,
+      "yardasEsperadas": 186.8,
       "rango80": [
-        89.2,
-        278.3
+        92.8,
+        282.0
       ],
-      "mediana": 183.1,
+      "mediana": 186.7,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.545
+          "prob": 0.567
         },
         {
           "linea": 199.5,
-          "prob": 0.406
+          "prob": 0.43
         },
         {
           "linea": 224.5,
-          "prob": 0.28
+          "prob": 0.3
         },
         {
           "linea": 249.5,
-          "prob": 0.184
+          "prob": 0.197
         },
         {
           "linea": 274.5,
-          "prob": 0.108
+          "prob": 0.118
         },
         {
           "linea": 299.5,
-          "prob": 0.06
+          "prob": 0.066
         }
       ]
     },
@@ -359,12 +273,12 @@
       "rival": "NE",
       "local": false,
       "partidosPrevios": 51,
-      "yardasEsperadas": 216.8,
+      "yardasEsperadas": 216.7,
       "rango80": [
-        122.9,
-        312.1
+        122.8,
+        312.0
       ],
-      "mediana": 216.9,
+      "mediana": 216.7,
       "probMasDe": [
         {
           "linea": 174.5,
@@ -372,11 +286,11 @@
         },
         {
           "linea": 199.5,
-          "prob": 0.591
+          "prob": 0.59
         },
         {
           "linea": 224.5,
-          "prob": 0.459
+          "prob": 0.458
         },
         {
           "linea": 249.5,
@@ -402,12 +316,12 @@
       "rival": "DEN",
       "local": true,
       "partidosPrevios": 12,
-      "yardasEsperadas": 174.0,
+      "yardasEsperadas": 174.1,
       "rango80": [
-        80.2,
-        269.3
+        80.1,
+        269.4
       ],
-      "mediana": 174.1,
+      "mediana": 174.0,
       "probMasDe": [
         {
           "linea": 174.5,
@@ -445,36 +359,36 @@
       "rival": "CHI",
       "local": false,
       "partidosPrevios": 152,
-      "yardasEsperadas": 242.1,
+      "yardasEsperadas": 241.3,
       "rango80": [
-        148.3,
-        337.4
+        147.4,
+        336.6
       ],
-      "mediana": 242.2,
+      "mediana": 241.3,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.824
+          "prob": 0.821
         },
         {
           "linea": 199.5,
-          "prob": 0.722
+          "prob": 0.719
         },
         {
           "linea": 224.5,
-          "prob": 0.593
+          "prob": 0.589
         },
         {
           "linea": 249.5,
-          "prob": 0.461
+          "prob": 0.456
         },
         {
           "linea": 274.5,
-          "prob": 0.327
+          "prob": 0.324
         },
         {
           "linea": 299.5,
-          "prob": 0.214
+          "prob": 0.212
         }
       ]
     },
@@ -488,36 +402,36 @@
       "rival": "DET",
       "local": true,
       "partidosPrevios": 48,
-      "yardasEsperadas": 257.8,
+      "yardasEsperadas": 259.0,
       "rango80": [
-        164.0,
-        353.1
+        165.0,
+        354.3
       ],
-      "mediana": 257.9,
+      "mediana": 258.9,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.87
+          "prob": 0.874
         },
         {
           "linea": 199.5,
-          "prob": 0.789
+          "prob": 0.793
         },
         {
           "linea": 224.5,
-          "prob": 0.678
+          "prob": 0.685
         },
         {
           "linea": 249.5,
-          "prob": 0.544
+          "prob": 0.55
         },
         {
           "linea": 274.5,
-          "prob": 0.405
+          "prob": 0.411
         },
         {
           "linea": 299.5,
-          "prob": 0.279
+          "prob": 0.285
         }
       ]
     },
@@ -531,10 +445,10 @@
       "rival": "CLE",
       "local": false,
       "partidosPrevios": 14,
-      "yardasEsperadas": 180.3,
+      "yardasEsperadas": 180.4,
       "rango80": [
         86.5,
-        275.6
+        275.7
       ],
       "mediana": 180.4,
       "probMasDe": [
@@ -548,7 +462,7 @@
         },
         {
           "linea": 224.5,
-          "prob": 0.267
+          "prob": 0.268
         },
         {
           "linea": 249.5,
@@ -556,11 +470,11 @@
         },
         {
           "linea": 274.5,
-          "prob": 0.103
+          "prob": 0.104
         },
         {
           "linea": 299.5,
-          "prob": 0.056
+          "prob": 0.057
         }
       ]
     },
@@ -574,10 +488,10 @@
       "rival": "IND",
       "local": true,
       "partidosPrevios": 12,
-      "yardasEsperadas": 215.6,
+      "yardasEsperadas": 215.7,
       "rango80": [
         121.8,
-        310.9
+        311.0
       ],
       "mediana": 215.7,
       "probMasDe": [
@@ -595,15 +509,15 @@
         },
         {
           "linea": 249.5,
-          "prob": 0.32
+          "prob": 0.321
         },
         {
           "linea": 274.5,
-          "prob": 0.209
+          "prob": 0.21
         },
         {
           "linea": 299.5,
-          "prob": 0.128
+          "prob": 0.129
         }
       ]
     },
@@ -620,7 +534,7 @@
       "yardasEsperadas": 204.9,
       "rango80": [
         111.0,
-        300.1
+        300.2
       ],
       "mediana": 204.9,
       "probMasDe": [
@@ -642,7 +556,7 @@
         },
         {
           "linea": 274.5,
-          "prob": 0.172
+          "prob": 0.173
         },
         {
           "linea": 299.5,
@@ -660,12 +574,12 @@
       "rival": "LA",
       "local": true,
       "partidosPrevios": 137,
-      "yardasEsperadas": 196.9,
+      "yardasEsperadas": 197.0,
       "rango80": [
-        103.1,
+        103.0,
         292.2
       ],
-      "mediana": 197.0,
+      "mediana": 196.9,
       "probMasDe": [
         {
           "linea": 174.5,
@@ -677,7 +591,7 @@
         },
         {
           "linea": 224.5,
-          "prob": 0.35
+          "prob": 0.351
         },
         {
           "linea": 249.5,
@@ -703,36 +617,36 @@
       "rival": "ARI",
       "local": false,
       "partidosPrevios": 6,
-      "yardasEsperadas": 236.5,
+      "yardasEsperadas": 234.9,
       "rango80": [
-        142.7,
-        331.8
+        140.9,
+        330.2
       ],
-      "mediana": 236.6,
+      "mediana": 234.8,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.804
+          "prob": 0.797
         },
         {
           "linea": 199.5,
-          "prob": 0.698
+          "prob": 0.69
         },
         {
           "linea": 224.5,
-          "prob": 0.565
+          "prob": 0.554
         },
         {
           "linea": 249.5,
-          "prob": 0.429
+          "prob": 0.417
         },
         {
           "linea": 274.5,
-          "prob": 0.298
+          "prob": 0.289
         },
         {
           "linea": 299.5,
-          "prob": 0.196
+          "prob": 0.19
         }
       ]
     },
@@ -746,36 +660,36 @@
       "rival": "LV",
       "local": true,
       "partidosPrevios": 2,
-      "yardasEsperadas": 219.3,
+      "yardasEsperadas": 221.4,
       "rango80": [
-        125.5,
-        314.6
+        127.5,
+        316.7
       ],
-      "mediana": 219.4,
+      "mediana": 221.4,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.732
+          "prob": 0.74
         },
         {
           "linea": 199.5,
-          "prob": 0.606
+          "prob": 0.619
         },
         {
           "linea": 224.5,
-          "prob": 0.475
+          "prob": 0.484
         },
         {
           "linea": 249.5,
-          "prob": 0.337
+          "prob": 0.348
         },
         {
           "linea": 274.5,
-          "prob": 0.221
+          "prob": 0.228
         },
         {
           "linea": 299.5,
-          "prob": 0.14
+          "prob": 0.147
         }
       ]
     },
@@ -791,10 +705,10 @@
       "partidosPrevios": 129,
       "yardasEsperadas": 212.7,
       "rango80": [
-        118.9,
+        118.7,
         308.0
       ],
-      "mediana": 212.8,
+      "mediana": 212.6,
       "probMasDe": [
         {
           "linea": 174.5,
@@ -802,7 +716,7 @@
         },
         {
           "linea": 199.5,
-          "prob": 0.572
+          "prob": 0.571
         },
         {
           "linea": 224.5,
@@ -837,11 +751,11 @@
         86.4,
         275.6
       ],
-      "mediana": 180.4,
+      "mediana": 180.3,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.529
+          "prob": 0.53
         },
         {
           "linea": 199.5,
@@ -861,7 +775,7 @@
         },
         {
           "linea": 299.5,
-          "prob": 0.056
+          "prob": 0.057
         }
       ]
     },
@@ -875,16 +789,16 @@
       "rival": "ATL",
       "local": false,
       "partidosPrevios": 16,
-      "yardasEsperadas": 229.7,
+      "yardasEsperadas": 229.9,
       "rango80": [
         135.9,
-        325.0
+        325.2
       ],
       "mediana": 229.8,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.775
+          "prob": 0.776
         },
         {
           "linea": 199.5,
@@ -900,7 +814,7 @@
         },
         {
           "linea": 274.5,
-          "prob": 0.264
+          "prob": 0.265
         },
         {
           "linea": 299.5,
@@ -918,32 +832,32 @@
       "rival": "NO",
       "local": true,
       "partidosPrevios": 96,
-      "yardasEsperadas": 206.7,
+      "yardasEsperadas": 206.9,
       "rango80": [
-        112.8,
-        302.0
+        112.9,
+        302.1
       ],
-      "mediana": 206.7,
+      "mediana": 206.8,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.672
+          "prob": 0.673
         },
         {
           "linea": 199.5,
-          "prob": 0.539
+          "prob": 0.54
         },
         {
           "linea": 224.5,
-          "prob": 0.399
+          "prob": 0.4
         },
         {
           "linea": 249.5,
-          "prob": 0.274
+          "prob": 0.275
         },
         {
           "linea": 274.5,
-          "prob": 0.178
+          "prob": 0.179
         },
         {
           "linea": 299.5,
@@ -961,36 +875,36 @@
       "rival": "DAL",
       "local": false,
       "partidosPrevios": 19,
-      "yardasEsperadas": 242.8,
+      "yardasEsperadas": 243.1,
       "rango80": [
-        148.9,
-        338.1
+        149.2,
+        338.4
       ],
-      "mediana": 242.8,
+      "mediana": 243.1,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.826
+          "prob": 0.827
         },
         {
           "linea": 199.5,
-          "prob": 0.724
+          "prob": 0.726
         },
         {
           "linea": 224.5,
-          "prob": 0.596
+          "prob": 0.599
         },
         {
           "linea": 249.5,
-          "prob": 0.465
+          "prob": 0.466
         },
         {
           "linea": 274.5,
-          "prob": 0.33
+          "prob": 0.332
         },
         {
           "linea": 299.5,
-          "prob": 0.216
+          "prob": 0.218
         }
       ]
     },
@@ -1004,36 +918,36 @@
       "rival": "NYG",
       "local": true,
       "partidosPrevios": 128,
-      "yardasEsperadas": 274.1,
+      "yardasEsperadas": 274.3,
       "rango80": [
-        180.2,
-        369.3
+        180.4,
+        369.6
       ],
-      "mediana": 274.1,
+      "mediana": 274.3,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.914
+          "prob": 0.915
         },
         {
           "linea": 199.5,
-          "prob": 0.846
+          "prob": 0.847
         },
         {
           "linea": 224.5,
-          "prob": 0.753
+          "prob": 0.754
         },
         {
           "linea": 249.5,
-          "prob": 0.635
+          "prob": 0.637
         },
         {
           "linea": 274.5,
-          "prob": 0.498
+          "prob": 0.499
         },
         {
           "linea": 299.5,
-          "prob": 0.362
+          "prob": 0.363
         }
       ]
     },
@@ -1047,36 +961,36 @@
       "rival": "SF",
       "local": false,
       "partidosPrevios": 7,
-      "yardasEsperadas": 173.9,
+      "yardasEsperadas": 164.8,
       "rango80": [
-        80.0,
-        269.2
+        70.9,
+        260.1
       ],
-      "mediana": 174.0,
+      "mediana": 164.8,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.498
+          "prob": 0.447
         },
         {
           "linea": 199.5,
-          "prob": 0.362
+          "prob": 0.315
         },
         {
           "linea": 224.5,
-          "prob": 0.238
+          "prob": 0.207
         },
         {
           "linea": 249.5,
-          "prob": 0.153
+          "prob": 0.126
         },
         {
           "linea": 274.5,
-          "prob": 0.088
+          "prob": 0.07
         },
         {
           "linea": 299.5,
-          "prob": 0.048
+          "prob": 0.036
         }
       ]
     },
@@ -1090,36 +1004,36 @@
       "rival": "PHI",
       "local": true,
       "partidosPrevios": 67,
-      "yardasEsperadas": 256.3,
+      "yardasEsperadas": 243.6,
       "rango80": [
-        162.5,
-        351.6
+        149.6,
+        338.9
       ],
-      "mediana": 256.4,
+      "mediana": 243.5,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.866
+          "prob": 0.828
         },
         {
           "linea": 199.5,
-          "prob": 0.781
+          "prob": 0.728
         },
         {
           "linea": 224.5,
-          "prob": 0.672
+          "prob": 0.603
         },
         {
           "linea": 249.5,
-          "prob": 0.537
+          "prob": 0.47
         },
         {
           "linea": 274.5,
-          "prob": 0.397
+          "prob": 0.334
         },
         {
           "linea": 299.5,
-          "prob": 0.272
+          "prob": 0.219
         }
       ]
     },
@@ -1133,12 +1047,12 @@
       "rival": "TEN",
       "local": false,
       "partidosPrevios": 1,
-      "yardasEsperadas": 201.6,
+      "yardasEsperadas": 201.7,
       "rango80": [
-        107.7,
-        296.9
+        107.8,
+        297.0
       ],
-      "mediana": 201.6,
+      "mediana": 201.7,
       "probMasDe": [
         {
           "linea": 174.5,
@@ -1146,19 +1060,19 @@
         },
         {
           "linea": 199.5,
-          "prob": 0.511
+          "prob": 0.512
         },
         {
           "linea": 224.5,
-          "prob": 0.376
+          "prob": 0.377
         },
         {
           "linea": 249.5,
-          "prob": 0.25
+          "prob": 0.251
         },
         {
           "linea": 274.5,
-          "prob": 0.163
+          "prob": 0.164
         },
         {
           "linea": 299.5,
@@ -1176,12 +1090,12 @@
       "rival": "PIT",
       "local": true,
       "partidosPrevios": 32,
-      "yardasEsperadas": 204.3,
+      "yardasEsperadas": 204.2,
       "rango80": [
-        110.4,
-        299.6
+        110.3,
+        299.5
       ],
-      "mediana": 204.3,
+      "mediana": 204.2,
       "probMasDe": [
         {
           "linea": 174.5,
@@ -1189,7 +1103,7 @@
         },
         {
           "linea": 199.5,
-          "prob": 0.525
+          "prob": 0.524
         },
         {
           "linea": 224.5,
@@ -1197,7 +1111,7 @@
         },
         {
           "linea": 249.5,
-          "prob": 0.263
+          "prob": 0.262
         },
         {
           "linea": 274.5,
@@ -1219,16 +1133,16 @@
       "rival": "CAR",
       "local": false,
       "partidosPrevios": 103,
-      "yardasEsperadas": 223.3,
+      "yardasEsperadas": 223.5,
       "rango80": [
-        129.5,
-        318.6
+        129.6,
+        318.8
       ],
-      "mediana": 223.4,
+      "mediana": 223.5,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.749
+          "prob": 0.75
         },
         {
           "linea": 199.5,
@@ -1236,19 +1150,19 @@
         },
         {
           "linea": 224.5,
-          "prob": 0.494
+          "prob": 0.495
         },
         {
           "linea": 249.5,
-          "prob": 0.358
+          "prob": 0.359
         },
         {
           "linea": 274.5,
-          "prob": 0.235
+          "prob": 0.237
         },
         {
           "linea": 299.5,
-          "prob": 0.15
+          "prob": 0.151
         }
       ]
     },
@@ -1262,10 +1176,10 @@
       "rival": "SEA",
       "local": true,
       "partidosPrevios": 56,
-      "yardasEsperadas": 227.8,
+      "yardasEsperadas": 227.9,
       "rango80": [
-        134.0,
-        323.1
+        133.9,
+        323.2
       ],
       "mediana": 227.9,
       "probMasDe": [
@@ -1283,11 +1197,11 @@
         },
         {
           "linea": 249.5,
-          "prob": 0.382
+          "prob": 0.383
         },
         {
           "linea": 274.5,
-          "prob": 0.254
+          "prob": 0.255
         },
         {
           "linea": 299.5,
@@ -1305,36 +1219,36 @@
       "rival": "GB",
       "local": false,
       "partidosPrevios": 66,
-      "yardasEsperadas": 206.5,
+      "yardasEsperadas": 210.2,
       "rango80": [
-        112.7,
-        301.8
+        116.2,
+        305.4
       ],
-      "mediana": 206.6,
+      "mediana": 210.1,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.672
+          "prob": 0.692
         },
         {
           "linea": 199.5,
-          "prob": 0.538
+          "prob": 0.557
         },
         {
           "linea": 224.5,
-          "prob": 0.399
+          "prob": 0.419
         },
         {
           "linea": 249.5,
-          "prob": 0.273
+          "prob": 0.291
         },
         {
           "linea": 274.5,
-          "prob": 0.177
+          "prob": 0.191
         },
         {
           "linea": 299.5,
-          "prob": 0.106
+          "prob": 0.115
         }
       ]
     },
@@ -1348,36 +1262,36 @@
       "rival": "HOU",
       "local": true,
       "partidosPrevios": 67,
-      "yardasEsperadas": 228.1,
+      "yardasEsperadas": 231.8,
       "rango80": [
-        134.3,
-        323.4
+        137.8,
+        327.0
       ],
-      "mediana": 228.2,
+      "mediana": 231.7,
       "probMasDe": [
         {
           "linea": 174.5,
-          "prob": 0.769
+          "prob": 0.782
         },
         {
           "linea": 199.5,
-          "prob": 0.654
+          "prob": 0.673
         },
         {
           "linea": 224.5,
-          "prob": 0.519
+          "prob": 0.539
         },
         {
           "linea": 249.5,
-          "prob": 0.384
+          "prob": 0.4
         },
         {
           "linea": 274.5,
-          "prob": 0.257
+          "prob": 0.274
         },
         {
           "linea": 299.5,
-          "prob": 0.168
+          "prob": 0.179
         }
       ]
     }
